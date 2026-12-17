@@ -1,7 +1,6 @@
 EXAMPLES = [
-    "Most popular AI Agent frameworks in 2026",
-    "Most commercially successful Agentic AI implementations in 2026",
-    "Celebrities who don't like cheese",
+    "Top 5 Headlines in India",
+    "Top 5 Celebraties in the World"
 ]
 
 HEADER_HTML = """
@@ -9,10 +8,9 @@ HEADER_HTML = """
     <div class="dr-mark">
         <span class="dr-bar dr-bar-1"></span>
         <span class="dr-bar dr-bar-2"></span>
-        <span class="dr-bar dr-bar-3"></span>
     </div>
     <div class="dr-titles">
-        <h1>Deep<span class="dr-sep">/</span>Research</h1>
+        <h1>Deep<span class="dr-sep">/</span>Research     Created by Santosh</h1>
         <p>Multi-search web investigation</p>
     </div>
 </div>
